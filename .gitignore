@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env (se alguém criar venv aqui dentro)
+.venv/
+venv/
+
+# Streamlit cache
+.streamlit/
+
+# OS / Editor
+.DS_Store
+.vscode/
